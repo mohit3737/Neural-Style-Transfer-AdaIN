@@ -34,7 +34,9 @@ An end-to-end Computer Vision project implementing **Arbitrary Neural Style Tran
   - **High-Fidelity Perceptual NST**: ~4.9s optimization using multi-scale Gram matrices (`relu1_1` to `relu5_1`), Total Variation denoising, and global color alignment.
 - **🎮 Hardware-Accelerated**: Optimized for NVIDIA RTX 4060 Laptop GPU with automatic CPU fallback.
 - **🎨 Interactive Web Studio**: Full-featured Streamlit UI with 1-click sample presets, custom drag-and-drop file upload, and high-res PNG download.
-- **🛡️ 100% Robust**: 11-stage automated regression test suite covering feature extraction, memory bounds, and latency.
+- **✅ Tested**: 11-stage automated test suite covering feature extraction, memory bounds, and latency.
+
+> ⚠️ **Note:** The included decoder checkpoint was trained for only 100 batches (about 800 image pairs), so the fast AdaIN output is a demo-level result. The perceptual mode gives higher quality.
 
 ---
 
@@ -119,7 +121,7 @@ Benchmarked on **Intel Core i7-13620H** and **NVIDIA GeForce RTX 4060 Laptop GPU
 
 ---
 
-## 🎓 Technical Interview Defense (FAQ)
+## 📚 Design Notes & FAQ
 
 <details>
 <summary><b>1. Why use VGG19 instead of ResNet or Vision Transformers?</b></summary>
@@ -150,5 +152,5 @@ VGG19 features a strictly sequential feed-forward convolutional architecture wit
 ## 👨‍💻 Author & Contact
 
 **Mohit Ramoliya**  
-AI/ML Engineer & Deep Learning Practitioner  
+B.Tech AI/ML Student @ PPSU  
 [GitHub Profile](https://github.com/mohit3737) • [Live App](https://neural-style-transfer-adain-jcnwxjcmfy3crkvciaw36y.streamlit.app/)
